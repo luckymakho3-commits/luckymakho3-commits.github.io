@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "za.co.fifsa.bible",
+      "sha256_cert_fingerprints": [
+        "71:BC:06:1C:AF:9E:15:B5:59:2B:1F:58:52:3B:61:D2:EA:24:7B:B0:64:D3:DF:21:7E:E6:53:F2:C8:EF:47:B3"
+      ]
+    }
+  }
+]
